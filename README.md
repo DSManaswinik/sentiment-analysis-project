@@ -1,6 +1,3 @@
-Great 🚀 Here’s a ready-to-use **`README.md`** for your project. You can copy-paste it into your project root (`sentiment-analysis-project/`).
-
----
 
 ```markdown
 # 🎭 Sentiment Analysis on IMDB Movie Reviews
@@ -99,7 +96,3 @@ python src/main.py
 
 ```
 
----
-
-Would you like me to also generate a **`requirements.txt`** for this project (so others can install dependencies easily)?
-```
