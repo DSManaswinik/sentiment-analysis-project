@@ -27,10 +27,6 @@ python main.py
 
 When training finishes, you can type your own sentences. These are scored with VADER, not the trained models.
 
-## Known issue
-
-The reported VADER accuracy is too low. The code labels positive reviews as 2, while the dataset uses 1, so correct positive predictions are counted as wrong.
-
 ## Project structure
 
 | Path | Purpose |

@@ -73,13 +73,9 @@ class SentimentModelTrainer:
         for text in texts:
             scores = self.vader_analyzer.polarity_scores(text)
 
-            # Convert compound score to categorical prediction
-            if scores['compound'] >= 0.05:
-                predictions.append(2)  # Positive
-            elif scores['compound'] <= -0.05:
-                predictions.append(0)  # Negative
-            else:
-                predictions.append(1)  # Neutral
+            # The dataset has two labels (0 = negative, 1 = positive) and no neutral,
+            # so split on the sign of the compound score.
+            predictions.append(1 if scores['compound'] >= 0 else 0)
 
         return np.array(predictions)
 
